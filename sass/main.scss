@@ -1,0 +1,36 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+@import './all_block/fonts';
+body {
+    overflow-x: hidden;
+    font-family: 'Barlow', sans-serif;
+    background-color: #fefcf7;
+}
+
+.container {
+    max-width: 1320px;
+    padding: 20px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+@import './all_block/nav';
+@import './all_block/header';
+@import './all_block/section1';
+@import './all_block/section2';
+@import './all_block/section3';
+@import './all_block/footer';
+@import './about_block/aboutheader';
+@import './about_block/asection1';
+@import './about_block/_asection2';
+@import './about_block/asection3';
+@import './about_block/_afooter';
+@import './create_block/cheader';
+@import './create_block/csection1.scss';
+@import './create_block/csection2.scss';
+@import './create_block/cfooter.scss';

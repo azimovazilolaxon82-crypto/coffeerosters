@@ -1,0 +1,73 @@
+.about {
+    background-image: url('../../images/aboutrasm/aboutrasm.jpg');
+    background-repeat: no-repeat;
+    height: 454px;
+    background-size: contain;
+    border-radius: 10px;
+    padding: 117px 0 32px 85px;
+    margin-top: 58px;
+    &__info {
+        text-align: left;
+    }
+    &__title {
+        font-family: 'Fraunces', serif;
+        font-weight: 900;
+        font-size: 40px;
+        line-height: 48px;
+        letter-spacing: 1px;
+        color: #FEFCF7;
+    }
+    &__text {
+        padding-top: 24px;
+        width: 490px;
+        font-weight: 400;
+        font-size: 15px;
+        line-height: 26px;
+        letter-spacing: 1px;
+        color: #FEFCF7;
+    }
+}
+
+@media (max-width: 768px) {
+    .about {
+        background-image: url('../../images/aboutrasm/abouttablet.jpg');
+        padding: 118px 0 0 58px;
+        &__title {
+            font-size: 32px;
+            line-height: 40px;
+        }
+        &__text {
+            width: 398px;
+            line-height: 25px;
+        }
+    }
+}
+
+@media (max-width: 475px) {
+    .about {
+        background-image: url('../../images/aboutrasm/aboutphone.jpg');
+        background-position: top center;
+        max-width: 427px;
+        width: 100%;
+        // margin: 0 auto;
+        margin-top: 58px;
+        padding: 0;
+        &__info{
+            padding: 111px 24px 87px 24px;
+        }
+        &__title {
+            padding: 0;
+            text-align: center;
+            // padding: 0 0 0 39px;
+            font-size: 28px;
+            line-height: 28px;
+        }
+        &__text {
+            padding: 0;
+            width: 279px;
+            text-align: center;
+            // padding: 24px 109px 0 0;
+            line-height: 25px;
+        }
+    }
+}

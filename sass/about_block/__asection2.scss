@@ -1,0 +1,96 @@
+.Uncompromising {
+    background-color: #293039FF;
+    border-radius: 10px;
+    max-width: 1280px;
+    width: 100%;
+    height: 474px;
+    margin: 0 auto;
+    margin-top: 256px;
+    &__info {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: 125px;
+    }
+    &__text {
+        color: #FEFCF7;
+        width: 540px;
+        height: 210px;
+        h2 {
+            font-family: 'Fraunces', serif;
+            font-weight: 900;
+            font-size: 40px;
+            line-height: 48px;
+            letter-spacing: 1px;
+        }
+        p {
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 26px;
+            letter-spacing: 1px;
+            opacity: 80%;
+        }
+    }
+    &__image {
+        margin-top: -88px;
+        padding-bottom: 88px;
+        img {
+            border-radius: 8px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .Uncompromising {
+        max-width: 688px;
+        width: 100%;
+        height: 605px;
+        &__info {
+            flex-direction: column-reverse;
+        }
+        &__text {
+            text-align: center;
+            h3 {
+                font-size: 32px;
+            }
+            p {
+                padding-top: 24px;
+                font-size: 15px;
+                line-height: 25px;
+            }
+        }
+        &__image {
+            padding-bottom: 64px;
+            img {
+                width: 573px;
+                height: 320px;
+            }
+        }
+    }
+}
+
+@media (max-width: 475px) {
+    .Uncompromising {
+        max-width: 327px;
+        width: 100%;
+        height: 509px;
+        padding: 0 24px 61px 24px;
+        &__text {
+            width: 279px;
+            height: 306px;
+            h2 {
+                font-size: 28px;
+                line-height: 28px;
+            }
+            p {text-align: center;
+
+            }
+        }
+        &__image {
+            img {
+                width: 279px;
+                height: 156px;
+            }
+        }
+    }
+}

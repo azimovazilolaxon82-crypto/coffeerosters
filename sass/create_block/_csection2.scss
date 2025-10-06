@@ -1,0 +1,190 @@
+.drank {
+    display: flex;
+    align-items: start;
+    justify-content: center;
+    column-gap: 125px;
+    &__left {
+        text-align: center;
+    }
+    &__menyu1 h2 {
+        margin-top: 88px;
+        font-family: 'Fraunces', serif;
+        font-weight: 900;
+        font-size: 40px;
+        line-height: 48px;
+        letter-spacing: 1px;
+        color: #83888F;
+    }
+  .button {
+    background-color: #0E8784FF;
+    padding: 15px 31px 16px 31px;
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 25px;
+    text-align: center;
+    margin-top: 71px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+    border: none;
+    margin-right: 95px;
+    float: right; 
+    // Ustoz buni chatgptdan soradim chunki boshqa ilojim yoq edi
+}
+
+    .button:hover {
+        background-color: #66D2CFFF;
+    } 
+    &__menyu2 {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        column-gap: 10px;
+    }
+    &__menyu3:hover {
+        background-color: #0E8784;
+        color: white;
+        transition: 0.5s;
+        h4 {
+            color: white;
+        }
+        p {
+            color: white;
+        }
+    }
+    &__menyu3 {
+        margin-top: 53px;
+        padding: 32px 28px 84px 28px;
+        background-color: #F4F1EBFF;
+        border-radius: 8px;
+        color: #333D4B;
+        h4 {
+            font-family: 'Fraunces', serif;
+            font-weight: 900;
+            font-size: 24px;
+            line-height: 32px;
+            letter-spacing: 1px;
+            color: #333D4B;
+        }
+        p {
+            padding-top: 24px;
+            font-weight: 400;
+            font-size: 16px;
+            line-height: 26px;
+            letter-spacing: 1px;
+            color: #333D4B;
+        }
+    }
+}
+
+.drink {
+    &__desk1 {
+        font-family: 'Fraunces', serif;
+        padding: 24px;
+        color: #333D4B;
+        cursor: pointer;
+        transition: 0.3s;
+        display: flex;
+        align-items: center;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+    margin-bottom: 10px;
+
+    }
+    &__number {
+        width: 164px;
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 1px;
+    }
+    &__text {
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 32px;
+        letter-spacing: 1px;
+        // width: 152px;
+    }
+    &__number:hover {
+        color: #0E8784;
+        transition: 0.3s;
+    }
+    .green:hover {
+        color: #333D4B;
+        opacity: 40%;
+        transition: 0.3s;
+    }
+    .gray:hover {
+        color: #333D4B;
+        opacity: 60%;
+        transition: 0.3s;
+    }
+    .grey:hover {
+        color: #333D4B;
+        opacity: 40%;
+        transition: 0.3s;
+    }
+    .kulrang:hover {
+        color: #333D4B;
+        opacity: 40%;
+        transition: 0.3s;
+    }
+    hr {
+        width: 255px;
+        margin: 0 0 0 90px;
+    }
+}
+
+.kokqismi {
+    background-color: #333D4B;
+    border-radius: 10px;
+    margin-top: 88px;
+    &__text {
+        padding: 27px 64px;
+        h6 {
+            font-weight: 400;
+            font-size: 18px;
+            line-height: 26px;
+            text-transform: uppercase;
+            opacity: 50%;
+            color: #FFFFFF;
+        }
+        p {
+            font-family: 'Fraunces', serif;
+            font-weight: 900;
+            font-size: 24px;
+            line-height: 40px;
+            letter-spacing: 1px;
+            color: #FFFFFF;
+        }
+    }
+    .span1 {
+        font-family: 'Fraunces', serif;
+        font-weight: 900;
+        font-size: 24px;
+        line-height: 40px;
+        letter-spacing: 1px;
+        color: #0E8784;
+    }
+}
+@media (max-width: 768px){
+    .drank{
+        &__left{
+            display: none;
+        }
+    }
+}
+@media (max-width: 475px) {
+    .drank{
+        &__menyu1{
+            h2{
+                width: 371px;
+            }
+        }
+        &__menyu2{
+            flex-direction: column;
+        }
+    }
+}

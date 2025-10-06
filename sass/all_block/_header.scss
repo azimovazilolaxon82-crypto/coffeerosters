@@ -1,0 +1,93 @@
+.hero {
+  background-image: url('../../images/hero-bg.jpg');
+  height: 670px;
+  background-repeat: no-repeat;
+  background-size: contain;
+ margin-top: 58px;
+  border-radius: 10px;
+  padding: 117px 0 32px 85px;
+  &__info {
+    width: 493px;
+  }
+  &__title {
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-size: 72px;
+    line-height: 72px;
+    color: white;
+  }
+  &__text {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 26px;
+    color: white;
+    opacity: 80%;
+
+  }
+  &__btn {
+    background-color: #0E8784FF;
+    padding: 15px 31px 16px 31px;
+    font-family: 'Fraunces', serif;
+    font-weight: 900;
+    font-size: 18px;
+    line-height: 25px;
+    text-align: center;
+    margin-top: 71px;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+    transition: 0.5s;
+    border: none;
+  }
+  &__btn:hover {
+    background-color: #66D2CFFF;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    background-image: url('../../images/tablet-bg.jpg');
+    padding: 70px 0 104px 58px;
+
+    &__info {
+      width: 398px;
+    }
+    &__title {
+      font-size: 48px;
+      line-height: 48px;
+      width: 329px;
+    }
+    &__text {
+      font-size: 15px;
+      line-height: 25px;
+      padding-top: 24px;
+    }
+    &__btn {
+      margin-top: 40px;
+    }
+  }
+}
+
+@media (max-width: 475px) {
+  .hero {
+    background-image: url('../../images/mobile-bg.jpg');
+    padding: 100px 58px;
+    &__info {
+      width: 279px;
+      text-align: center;
+    }
+    &__title {
+      width: 279px;
+      font-size: 40px;
+      line-height: 40px;
+    }
+    &__text {
+      font-size: 15px;
+      line-height: 25px;
+      padding-top: 24px;
+    }
+    &__btn {
+      margin-top: 39px;
+    }
+  }
+}
