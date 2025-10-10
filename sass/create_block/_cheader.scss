@@ -1,10 +1,10 @@
 .create {
-    background-image: url('../../images/aboutrasm/aboutrasm.jpg');
+    background-image: url('../../images/create/create.jpg');
     background-repeat: no-repeat;
     height: 454px;
     background-size: contain;
     border-radius: 10px;
-    padding: 117px 0 32px 85px;
+    padding: 69px 0 32px 85px;
     margin-top: 58px;
     &__info {
         text-align: left;
@@ -31,10 +31,6 @@
 @media (max-width: 768px) {
     .create {
         background-image: url('../../images/create/orqafontablet.jpg');
-        &__info{
-            padding: 118px 0 0 58px;
-
-        }
         &__title {
             font-size: 48px;
             line-height: 48px;

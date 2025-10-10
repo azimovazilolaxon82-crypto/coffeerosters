@@ -1,6 +1,5 @@
 footer {
     background-color: #2C343E;
-    margin-top: 168px;
 }
 
 .ohirgisi{
@@ -57,6 +56,9 @@ footer {
 }
 
 @media (max-width: 768px) {
+    footer{
+        margin-top: 200px;
+    }
     .ohirgisi {
         flex-direction: column;
         &__left {
@@ -70,10 +72,10 @@ footer {
 }
 
 @media (max-width: 475px) {
-    footer{
-        margin-top: 925px;
+    // footer{
+    //     margin-top: 925px;
         
-    }
+    // }
     .ohirgisi {
         &__right {
             padding-bottom: 48px;

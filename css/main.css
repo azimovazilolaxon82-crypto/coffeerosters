@@ -291,6 +291,7 @@ nav {
   width: 622px;
   height: 80px;
   margin: 0 auto;
+  margin-bottom: 85px;
 }
 .choose__box {
   display: flex;
@@ -588,6 +589,7 @@ nav {
 }
 footer {
   background-color: #2C343E;
+  margin-top: 200px;
 }
 
 .footer {
@@ -758,6 +760,7 @@ footer {
   color: #333D4B;
 }
 .commitment__matn p {
+  padding-top: 32px;
   font-weight: 400;
   font-size: 16px;
   line-height: 26px;
@@ -832,6 +835,7 @@ footer {
   letter-spacing: 1px;
 }
 .Uncompromising__text p {
+  padding-top: 32px;
   font-weight: 400;
   font-size: 16px;
   line-height: 26px;
@@ -975,7 +979,6 @@ footer {
 }
 footer {
   background-color: #2C343E;
-  margin-top: 168px;
 }
 
 .ohirgisi {
@@ -1033,6 +1036,9 @@ footer {
 }
 
 @media (max-width: 768px) {
+  footer {
+    margin-top: 200px;
+  }
   .ohirgisi {
     flex-direction: column;
   }
@@ -1045,9 +1051,6 @@ footer {
   }
 }
 @media (max-width: 475px) {
-  footer {
-    margin-top: 925px;
-  }
   .ohirgisi__right {
     padding-bottom: 48px;
   }
@@ -1057,12 +1060,12 @@ footer {
   }
 }
 .create {
-  background-image: url("../../images/aboutrasm/aboutrasm.jpg");
+  background-image: url("../../images/create/create.jpg");
   background-repeat: no-repeat;
   height: 454px;
   background-size: contain;
   border-radius: 10px;
-  padding: 117px 0 32px 85px;
+  padding: 69px 0 32px 85px;
   margin-top: 58px;
 }
 .create__info {
@@ -1089,9 +1092,6 @@ footer {
 @media (max-width: 768px) {
   .create {
     background-image: url("../../images/create/orqafontablet.jpg");
-  }
-  .create__info {
-    padding: 118px 0 0 58px;
   }
   .create__title {
     font-size: 48px;
@@ -1168,7 +1168,7 @@ footer {
   height: 31px;
   border-radius: 50%;
   border: 2px solid teal;
-  background-color: #fff;
+  background-color: #282f38;
   z-index: 1;
 }
 .blue__cards {
@@ -1294,6 +1294,7 @@ footer {
   column-gap: 125px;
 }
 .drank__left {
+  margin-top: 88px;
   text-align: center;
 }
 .drank__menyu1 h2 {
@@ -1468,7 +1469,6 @@ footer {
 }
 footer {
   background-color: #2C343E;
-  margin-top: 120px;
 }
 
 .foter {
